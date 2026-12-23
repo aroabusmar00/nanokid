@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QR</title>
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="qr">
+<main>
+  <h1 data-t="nombre"></h1>
+  <p data-t="qrIntro"></p>
+  <img id="qr" alt="">
+  <p id="direccion"></p>
+  <form class="nover">
+    <label for="url" data-t="qrDireccion"></label>
+    <input id="url" type="url" autocomplete="off" spellcheck="false">
+    <p id="avisoQr" class="error" role="status" hidden></p>
+    <div>
+      <button id="bImprimir" class="principal" type="button" data-t="qrImprimir"></button>
+      <a id="bDescargar" class="boton" download="qr-nanokid.png" data-t="qrDescargar"></a>
+      <a class="boton" href="index.html" data-t="volver"></a>
+    </div>
+  </form>
+</main>
+<script src="vendor/qrcode/qrcode.js"></script>
+<script type="module" src="js/qr.js"></script>
+</body>
+</html>

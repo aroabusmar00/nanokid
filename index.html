@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NanoKid</title>
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="visor">
+<aside class="panel">
+  <header>
+    <h1 data-t="nombre"></h1>
+    <p class="lema" data-t="lema"></p>
+  </header>
+  <section id="explicacion" class="vacia" aria-live="polite">
+    <button id="bCerrar" class="cerrar" type="button" data-t-aria="cerrar">✕</button>
+    <h2 id="expNombre"></h2>
+    <p id="expQuimica" class="quimica"></p>
+    <p id="expTexto"></p>
+  </section>
+  <nav class="pases">
+    <button id="bAnterior" type="button" data-t="anterior"></button>
+    <span id="contador"></span>
+    <button id="bSiguiente" type="button" data-t="siguiente"></button>
+    <button id="bSalir" type="button" data-t="salir"></button>
+    <p class="teclas" data-t="teclas"></p>
+  </nav>
+  <section class="ficha">
+    <h2 data-t="ficha"></h2>
+    <dl>
+      <dt data-t="fichaFormula"></dt><dd>C<sub>39</sub>H<sub>42</sub>O<sub>2</sub></dd>
+      <dt data-t="fichaAltura"></dt><dd data-t="fichaAlturaValor"></dd>
+      <dt data-t="fichaAutores"></dt><dd data-t="fichaAutoresValor"></dd>
+      <dt data-t="fichaLugar"></dt><dd data-t="fichaLugarValor"></dd>
+    </dl>
+  </section>
+  <ul class="leyenda" data-t-aria="leyenda">
+    <li><i class="c"></i><span data-t="leyendaC"></span></li>
+    <li><i class="h"></i><span data-t="leyendaH"></span></li>
+    <li><i class="o"></i><span data-t="leyendaO"></span></li>
+    <li><i class="aro"></i><span data-t="leyendaAro"></span></li>
+    <li><i class="triple"></i><span data-t="leyendaTriple"></span></li>
+  </ul>
+  <nav class="enlaces">
+    <a class="principal" href="ra.html" data-t="verRA"></a>
+    <a href="tarjeta/tarjeta-nanokid-a5.pdf" data-t="verTarjeta"></a>
+    <a href="qr.html" data-t="verQR"></a>
+  </nav>
+</aside>
+<main>
+  <div id="escena">
+    <canvas id="lienzo" role="img" data-t-aria="lienzo"></canvas>
+    <div id="capa" class="capa"></div>
+    <p id="estado" class="estado" data-t="cargando"></p>
+  </div>
+  <div class="mandos">
+    <button id="bGirar" type="button"></button>
+    <button id="bFrontal" type="button" data-t="frontal"></button>
+    <button id="bFlechas" type="button"></button>
+    <button id="bModelo" type="button"></button>
+    <button id="bPresentar" class="principal" type="button" data-t="presentar"></button>
+  </div>
+</main>
+<script type="module" src="js/visor.js"></script>
+</body>
+</html>

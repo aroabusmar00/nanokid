@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NanoKid RA</title>
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="ra">
+<div id="vista" class="vista"></div>
+<div id="capa" class="capa"></div>
+<p id="aviso" class="aviso" role="status" hidden><span data-t="enfoca"></span></p>
+<div id="mandos" class="mandos" hidden>
+  <button id="bGirar" type="button"></button>
+  <button id="bFlechas" type="button"></button>
+  <button id="bModelo" type="button"></button>
+  <button id="bPlano" type="button"></button>
+</div>
+<section id="explicacion" class="vacia" aria-live="polite">
+  <button id="bCerrar" class="cerrar" type="button" data-t-aria="cerrar">✕</button>
+  <h2 id="expNombre"></h2>
+  <p id="expQuimica" class="quimica"></p>
+  <p id="expTexto"></p>
+</section>
+<main id="inicio" class="inicio">
+  <img src="tarjeta/tarjeta-nanokid-a5.png" alt="" width="148" height="210">
+  <div>
+    <h1 data-t="tituloRA"></h1>
+    <p id="mensaje" data-t="raIntro"></p>
+    <button id="bAbrir" class="principal" type="button" data-t="abrirCamara"></button>
+    <p class="nota" data-t="raPrivacidad"></p>
+    <nav><a href="tarjeta/tarjeta-nanokid-a5.pdf" data-t="verTarjeta"></a><a href="index.html" data-t="volver"></a></nav>
+  </div>
+</main>
+<script type="module" src="js/ra.js"></script>
+</body>
+</html>
