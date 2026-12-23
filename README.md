@@ -22,7 +22,7 @@ Web estática para enseñar en clase la molécula NanoKid (C₃₉H₄₂O₂).
 
 1. Abre `qr.html` **desde la web publicada** e imprímelo. El QR toma la dirección de la propia página.
 2. Imprime la tarjeta al 100 % («Tamaño real»), mejor en color y papel mate. En A4 también vale: recorta después.
-3. Pruébalo con un iPhone (iOS 15 o posterior, en Safari).
+3. Pruébalo antes con un iPhone, en Safari. Debería funcionar desde iOS 15, pero no se ha comprobado en un iPhone real.
 
 ## En clase
 
